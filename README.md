@@ -24,6 +24,16 @@ curl -fsSL https://raw.githubusercontent.com/convene-lab/convene-import/v1.0.0/i
 
 Read the script before you run it. They are short, and the version in the command is pinned to a release tag.
 
+**Android (Termux + Shizuku):**
+
+Start Shizuku, and have `rish` and `rish_shizuku.dex` in your Termux home folder. Download `android.sh`, then run:
+
+```bash
+bash android.sh
+```
+
+It reads the game's `Client.log` through Shizuku and falls back to `logcat`. It makes no network requests. Set `RISH=/path/to/rish` if yours is elsewhere, or pass a `Client.log` path as the first argument.
+
 ## What the scripts do
 
 - Look for `Client.log` and `debug.log` in common install locations, the registry (Windows), Steam, Wine, Lutris, and bottle folders.
@@ -39,4 +49,5 @@ On Windows the script can, only after asking you:
 ## Licenses
 
 - `import.ps1`: GPL-3.0. See `LICENSES/GPL-3.0.txt`.
+- `android.sh`: MIT, same terms as `import.sh`.
 - `import.sh`: MIT. The license text is in the header of the file.
